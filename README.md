@@ -9,7 +9,7 @@ I build backend systems, developer tooling, and AI infrastructure. Currently wor
 <!-- OSS-CONTRIBUTIONS:START -->
 ### Live Open Source Activity
 
-**90** Merged PRs &nbsp;·&nbsp; **41** Issues Raised &nbsp;·&nbsp; **25** Issues Taken &nbsp;·&nbsp; **72** Reviews Given
+**91** Merged PRs &nbsp;·&nbsp; **41** Issues Raised &nbsp;·&nbsp; **25** Issues Taken &nbsp;·&nbsp; **72** Reviews Given
 
 **Languages** (OSS contributions)
 
@@ -28,11 +28,11 @@ TypeScript  █   1%
 - [`tokio-rs/tokio`](https://github.com/tokio-rs/tokio/pull/8721) — fs: fix `io_uring` platform gates and enable read on musl
 
 **Recent merged PRs**
+- [`tokio-rs/tokio-metrics`](https://github.com/tokio-rs/tokio-metrics/pull/138) — fix: fix dev builds and doc tests on Windows
 - [`open-telemetry/opentelemetry-go-compile-contrib`](https://github.com/open-telemetry/opentelemetry-go-compile-contrib/pull/51) — feat(runtime): filter unwanted root spans
 - [`rust-lang/miri`](https://github.com/rust-lang/miri/pull/5635) — Test append mode with seek and reads
 - [`open-telemetry/opentelemetry-rust`](https://github.com/open-telemetry/opentelemetry-rust/pull/3865) — fix(otlp): isolate meter providers in metrics integration tests
 - [`rust-lang/rust`](https://github.com/rust-lang/rust/pull/164864) — Avoid hoisting uninitialized reads in EarlyOtherwiseBranch
-- [`open-telemetry/opentelemetry-rust`](https://github.com/open-telemetry/opentelemetry-rust/pull/3774) — perf(sdk): avoid tracer clones for non-recording spans
 
-<sub>Updated 2026-12-02 · auto-refreshed daily from live GitHub + GitLab search</sub>
+<sub>Updated 2026-12-03 · auto-refreshed daily from live GitHub + GitLab search</sub>
 <!-- OSS-CONTRIBUTIONS:END -->
