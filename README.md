@@ -9,14 +9,13 @@ I build backend systems, developer tooling, and AI infrastructure. Currently wor
 <!-- OSS-CONTRIBUTIONS:START -->
 ### Live Open Source Activity
 
-**91** Merged PRs &nbsp;·&nbsp; **41** Issues Raised &nbsp;·&nbsp; **25** Issues Taken &nbsp;·&nbsp; **72** Reviews Given
+**91** Merged PRs &nbsp;·&nbsp; **41** Issues Raised &nbsp;·&nbsp; **25** Issues Taken &nbsp;·&nbsp; **73** Reviews Given
 
 **Languages** (OSS contributions)
 
 ```text
 Rust        ██████████████████████████  73%
-Go          ████████  23%
-C           █   3%
+Go          █████████  26%
 TypeScript  █   1%
 ```
 
@@ -34,5 +33,5 @@ TypeScript  █   1%
 - [`open-telemetry/opentelemetry-rust`](https://github.com/open-telemetry/opentelemetry-rust/pull/3865) — fix(otlp): isolate meter providers in metrics integration tests
 - [`rust-lang/rust`](https://github.com/rust-lang/rust/pull/164864) — Avoid hoisting uninitialized reads in EarlyOtherwiseBranch
 
-<sub>Updated 2026-12-03 · auto-refreshed daily from live GitHub + GitLab search</sub>
+<sub>Updated 2026-12-04 · auto-refreshed daily from live GitHub + GitLab search</sub>
 <!-- OSS-CONTRIBUTIONS:END -->
