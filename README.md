@@ -33,5 +33,5 @@ TypeScript  █   1%
 - [`open-telemetry/opentelemetry-rust`](https://github.com/open-telemetry/opentelemetry-rust/pull/3865) — fix(otlp): isolate meter providers in metrics integration tests
 - [`rust-lang/rust`](https://github.com/rust-lang/rust/pull/164864) — Avoid hoisting uninitialized reads in EarlyOtherwiseBranch
 
-<sub>Updated 2026-12-05 · auto-refreshed daily from live GitHub + GitLab search</sub>
+<sub>Updated 2026-12-06 · auto-refreshed daily from live GitHub + GitLab search</sub>
 <!-- OSS-CONTRIBUTIONS:END -->
