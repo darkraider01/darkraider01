@@ -14,8 +14,8 @@ I build backend systems, developer tooling, and AI infrastructure. Currently wor
 **Languages** (OSS contributions)
 
 ```text
-Rust        ██████████████████████████  73%
-Go          █████████  26%
+Rust        █████████████████████████  72%
+Go          █████████  27%
 TypeScript  █   1%
 ```
 
@@ -33,5 +33,5 @@ TypeScript  █   1%
 - [`open-telemetry/opentelemetry-rust`](https://github.com/open-telemetry/opentelemetry-rust/pull/3865) — fix(otlp): isolate meter providers in metrics integration tests
 - [`rust-lang/rust`](https://github.com/rust-lang/rust/pull/164864) — Avoid hoisting uninitialized reads in EarlyOtherwiseBranch
 
-<sub>Updated 2026-12-09 · auto-refreshed daily from live GitHub + GitLab search</sub>
+<sub>Updated 2026-12-10 · auto-refreshed daily from live GitHub + GitLab search</sub>
 <!-- OSS-CONTRIBUTIONS:END -->
