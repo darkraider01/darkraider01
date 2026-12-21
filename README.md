@@ -9,7 +9,7 @@ I build backend systems, developer tooling, and AI infrastructure. Currently wor
 <!-- OSS-CONTRIBUTIONS:START -->
 ### Live Open Source Activity
 
-**91** Merged PRs &nbsp;·&nbsp; **41** Issues Raised &nbsp;·&nbsp; **25** Issues Taken &nbsp;·&nbsp; **79** Reviews Given
+**92** Merged PRs &nbsp;·&nbsp; **41** Issues Raised &nbsp;·&nbsp; **25** Issues Taken &nbsp;·&nbsp; **79** Reviews Given
 
 **Languages** (OSS contributions)
 
@@ -21,17 +21,17 @@ TypeScript  █   1%
 
 **Recent open PRs**
 - [`tokio-rs/tokio`](https://github.com/tokio-rs/tokio/pull/8789) — rt: track blocking pool queue latency
-- [`rust-lang/miri`](https://github.com/rust-lang/miri/pull/5587) — Expand incoming argfiles in cargo-miri
 - [`open-telemetry/opentelemetry-rust`](https://github.com/open-telemetry/opentelemetry-rust/pull/3859) — perf(sdk): consolidate tracer and recording span ownership into single Arc
 - [`tokio-rs/tokio`](https://github.com/tokio-rs/tokio/pull/8739) — examples: handle more than 16 headers in tinyhttp
 - [`tokio-rs/tokio`](https://github.com/tokio-rs/tokio/pull/8721) — fs: fix `io_uring` platform gates and enable read on musl
+- [`open-telemetry/opentelemetry-rust`](https://github.com/open-telemetry/opentelemetry-rust/pull/3811) — docs(sdk): document the Tokio lifecycle blocking workaround
 
 **Recent merged PRs**
+- [`rust-lang/miri`](https://github.com/rust-lang/miri/pull/5587) — Expand incoming argfiles in cargo-miri
 - [`tokio-rs/tokio-metrics`](https://github.com/tokio-rs/tokio-metrics/pull/138) — fix: fix dev builds and doc tests on Windows
 - [`open-telemetry/opentelemetry-go-compile-contrib`](https://github.com/open-telemetry/opentelemetry-go-compile-contrib/pull/51) — feat(runtime): filter unwanted root spans
 - [`rust-lang/miri`](https://github.com/rust-lang/miri/pull/5635) — Test append mode with seek and reads
 - [`open-telemetry/opentelemetry-rust`](https://github.com/open-telemetry/opentelemetry-rust/pull/3865) — fix(otlp): isolate meter providers in metrics integration tests
-- [`rust-lang/rust`](https://github.com/rust-lang/rust/pull/164864) — Avoid hoisting uninitialized reads in EarlyOtherwiseBranch
 
-<sub>Updated 2026-12-20 · auto-refreshed daily from live GitHub + GitLab search</sub>
+<sub>Updated 2026-12-21 · auto-refreshed daily from live GitHub + GitLab search</sub>
 <!-- OSS-CONTRIBUTIONS:END -->
