@@ -33,5 +33,5 @@ TypeScript  █   1%
 - [`rust-lang/miri`](https://github.com/rust-lang/miri/pull/5635) — Test append mode with seek and reads
 - [`open-telemetry/opentelemetry-rust`](https://github.com/open-telemetry/opentelemetry-rust/pull/3865) — fix(otlp): isolate meter providers in metrics integration tests
 
-<sub>Updated 2026-12-24 · auto-refreshed daily from live GitHub + GitLab search</sub>
+<sub>Updated 2026-12-25 · auto-refreshed daily from live GitHub + GitLab search</sub>
 <!-- OSS-CONTRIBUTIONS:END -->
